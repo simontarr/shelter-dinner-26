@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter Shelter Dinner · Dec 20</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Galilee Church Winter Shelter dinner team, Sunday, December 20.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1F3A5F;
+    --red: #A23B2A;
+    --green: #2E6B45;
+    --ink: #2B2B2B;
+    --muted: #6B6B6B;
+    --paper: #FFFDF9;
+    --cream: #F4EFE6;
+    --line: #DDD6CA;
+    --kitchen: #FBE9DC;
+    --serving: #E3EFE7;
+    --tables: #E4EBF5;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Lato, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 28px 20px 56px; }
+  h1, h2, h3 { font-family: Lora, Georgia, serif; color: var(--navy); line-height: 1.2; }
+  h1 { font-size: 2.1rem; margin: 0; }
+  .date { color: var(--red); font-weight: 700; margin: 6px 0 18px; }
+  h2 { font-size: 1.5rem; margin: 40px 0 14px; }
+  h3 { font-size: 1.25rem; margin: 0 0 2px; }
+  p { margin: 0 0 14px; }
+  a { color: var(--navy); }
+  ul { margin: 0; padding-left: 1.2em; }
+  li { margin: 0 0 8px; }
+
+  .facts { background: var(--cream); border-radius: 14px; padding: 6px 18px; margin-top: 8px; }
+  .fact { display: grid; grid-template-columns: 92px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .fact:last-child { border-bottom: 0; }
+  .fact dt { font-weight: 700; color: var(--navy); }
+  .fact dd { margin: 0; }
+  .fact dd p { margin: 0 0 6px; }
+  .fact dd p:last-child { margin: 0; }
+
+  .card { border-radius: 14px; padding: 18px 20px; margin: 0 0 14px; }
+  .card.kitchen { background: var(--kitchen); }
+  .card.kitchen h3 { color: var(--red); }
+  .card.serving { background: var(--serving); }
+  .card.serving h3 { color: var(--green); }
+  .card.tables { background: var(--tables); }
+  .arrive { font-weight: 700; margin: 0 0 8px; }
+  .names { margin: 0 0 12px; font-size: 1.05rem; }
+  .names.loading, .muted { color: var(--muted); }
+  .note { margin-top: 4px; }
+
+  .cookies { background: var(--cream); border-radius: 14px; padding: 20px; }
+  .tally { font-family: Lora, Georgia, serif; font-size: 1.6rem; font-weight: 700; color: var(--red); margin: 0 0 10px; }
+  .tally.done { color: var(--green); }
+  .bar { height: 14px; background: #fff; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; margin: 0 0 16px; }
+  .bar span { display: block; height: 100%; width: 0; background: var(--red); border-radius: 999px; transition: width .6s ease; }
+  .bar.done span { background: var(--green); }
+  .cookie-list { list-style: none; padding: 0; margin: 0 0 18px; }
+  .cookie-list li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); margin: 0; }
+  .cookie-list li:last-child { border-bottom: 0; }
+  .cookie-list .who { color: var(--muted); font-size: .95rem; }
+  .cookie-list .qty { white-space: nowrap; font-weight: 700; }
+  .button {
+    display: block; text-align: center; text-decoration: none;
+    background: var(--navy); color: #fff; font-weight: 700; font-size: 1.1rem;
+    padding: 16px; border-radius: 12px;
+  }
+  .button:active { opacity: .85; }
+  .button.outline { background: transparent; color: var(--navy); border: 2px solid var(--navy); margin-top: 6px; }
+
+  .timeline { border-top: 1px solid var(--line); }
+  .timeline .row { display: grid; grid-template-columns: 116px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .timeline .time { font-weight: 700; color: var(--red); }
+
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Winter Shelter Dinner</h1>
+  <p class="date">Sunday, December 20 · Galilee Church</p>
+  <p>Simon and Jen Tarr are cooking and transporting the dinner (chicken pot pie and collard greens). Our team heats it, serves it, sits with our guests, and cleans up.</p>
+
+  <dl class="facts">
+    <div class="fact"><dt>When</dt><dd>Kitchen team at 4:00 pm. Everyone else at 5:00 pm. We finish by 8:00 pm.</dd></div>
+    <div class="fact"><dt>Where</dt><dd><a href="https://maps.apple.com/?q=Galilee+Church&amp;address=3928+Pacific+Ave,+Virginia+Beach,+VA+23451">Galilee Church, 3928 Pacific Ave, Virginia Beach</a>. Dinner is in Tucker Hall.</dd></div>
+    <div class="fact"><dt>Bring</dt><dd>
+      <p>Nothing required.</p>
+      <p>Simon and Jen are providing dinner and Christmas cookies. Galilee provides coffee, water, and disposable plates and cutlery.</p>
+      <p>If you'd like, make a batch or two of your favorite Christmas cookies to share. <a href="#cookies">Add them to the cookie list</a> so we don't double up.</p>
+    </dd></div>
+    <div class="fact"><dt>Questions</dt><dd>Text Simon or Jen in the group text. Running late or can't make it? Text us too.</dd></div>
+  </dl>
+
+  <h2>Find your team</h2>
+
+  <section class="card kitchen">
+    <h3>Kitchen and Drinks</h3>
+    <p class="arrive">Arrive 4:00 pm</p>
+    <p class="names loading" data-team="Kitchen and Drinks" data-lead="Simon and Jen">Loading names…</p>
+    <ul>
+      <li>Heat the food in the ovens and keep it hot.</li>
+      <li>Make the coffee and set out water and desserts.</li>
+      <li>During dinner, keep the coffee and water pitchers full.</li>
+    </ul>
+  </section>
+
+  <section class="card serving">
+    <h3>Serving Line</h3>
+    <p class="arrive">Arrive 5:00 pm</p>
+    <p class="names loading" data-team="Serving Line">Loading names…</p>
+    <ul>
+      <li>Set up the buffet line with Simon and Jen.</li>
+      <li>Gloves on. Each of you serves one dish as guests come down the line.</li>
+      <li>When the line slows down, sit with a guest.</li>
+    </ul>
+  </section>
+
+  <section class="card tables">
+    <h3>Tables and Welcome</h3>
+    <p class="arrive">Arrive 5:00 pm</p>
+    <p class="names loading" data-team="Tables and Welcome">Loading names…</p>
+    <ul>
+      <li>Put napkins and silverware on every table.</li>
+      <li>Greet guests at the door and help them find a seat.</li>
+      <li>Sit with guests and learn their names.</li>
+    </ul>
+  </section>
+
+  <p class="note"><strong>Everyone</strong> helps clean up once the line closes. Anyone who joins the team later is on Tables and Welcome and helps with cleanup.</p>
+  <a class="button outline" href="https://docs.google.com/spreadsheets/d/1tejV47fmDNrdL5Av_cASvzJI-HfCX_zJQGAbG72ZS28/edit">See everyone's team and status</a>
+
+  <h2 id="cookies">Christmas cookies</h2>
+  <div class="cookies">
+    <p class="tally" id="tally">Loading…</p>
+    <div class="bar" id="bar"><span></span></div>
+    <ul class="cookie-list" id="cookie-list"></ul>
+    <a class="button" id="signup" href="https://docs.google.com/spreadsheets/d/1F5wau_A2gMdPGlNduq5MA3tRthlJ6Eg87xN63bYCzlA/edit">Add your cookies</a>
+  </div>
+
+  <h2>The evening</h2>
+  <div class="timeline">
+    <div class="row"><div class="time">4:00 pm</div><div>Kitchen team arrives. Ovens and coffee on.</div></div>
+    <div class="row"><div class="time">5:00 pm</div><div>Everyone else arrives. Set the tables and the buffet line.</div></div>
+    <div class="row"><div class="time">6:00 pm</div><div>Food is hot and the line is ready. A team member says grace (clergy will be there too).</div></div>
+    <div class="row"><div class="time">6:00 to 7:00</div><div>Guests arrive and eat. Up to 70 guests, with food for 100. If the arrival time moves, Simon will text.</div></div>
+    <div class="row"><div class="time">After service</div><div>Everyone cleans up.</div></div>
+    <div class="row"><div class="time">8:00 pm</div><div>We're done. The shelter sometimes runs bingo or cards afterward. Stay if you like.</div></div>
+  </div>
+
+  <h2>With our guests</h2>
+  <p>This week is about hospitality. We want every guest to leave feeling welcomed and cared for.</p>
+  <ul>
+    <li>Smile and say hello at the door.</li>
+    <li>Once the line is moving, sit down with someone and learn their name.</li>
+    <li>Pray for the people you meet.</li>
+    <li>Anything you give out, such as gloves, scarves, or hand warmers, give to everyone.</li>
+    <li>PIN Ministries staff handle the rules. If there's a problem, find them.</li>
+    <li>If a guest asks, the smoking area is outside, downstairs.</li>
+  </ul>
+
+  <h2>In the kitchen</h2>
+  <ul>
+    <li>Wear gloves whenever you handle or serve food.</li>
+    <li>Before using the ovens, burners, or flat top, turn on the vent hood and light. The switch is right of the ovens, by the pantry door. Then check that the pilot light is on.</li>
+    <li>Serving utensils are in the church kitchen.</li>
+    <li>Don't send guests off with snacks or food. They can't bring outside food back to the shelter.</li>
+  </ul>
+
+  <h2>Cleanup</h2>
+  <ul>
+    <li>Wash all non-disposable dishes, pans, and serving utensils.</li>
+    <li>Wipe down the counters and the serving line.</li>
+    <li>Clear and wipe every table in Tucker Hall, and reset the room.</li>
+  </ul>
+  <p>The bathrooms and the sleeping area aren't ours to clean.</p>
+
+  <footer>Galilee Church Winter Shelter, 2026</footer>
+</main>
+
+<script>
+(function () {
+  // Public sheets. Team Members and Status mirrors names from Simon's private roster.
+  var COOKIE_SHEET = "1F5wau_A2gMdPGlNduq5MA3tRthlJ6Eg87xN63bYCzlA";
+  var TEAM_SHEET = "1tejV47fmDNrdL5Av_cASvzJI-HfCX_zJQGAbG72ZS28";
+
+  function sheetUrl(id, tab, range) {
+    var url = "https://docs.google.com/spreadsheets/d/" + id +
+      "/gviz/tq?tqx=out:csv&headers=0&sheet=" + encodeURIComponent(tab);
+    if (range) url += "&range=" + encodeURIComponent(range);
+    return url + "&t=" + Date.now();
+  }
+
+  // Small CSV parser that handles quoted fields.
+  function parseCSV(text) {
+    var rows = [], row = [], field = "", inQuotes = false;
+    for (var i = 0; i < text.length; i++) {
+      var c = text[i];
+      if (inQuotes) {
+        if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+        else if (c === '"') { inQuotes = false; }
+        else { field += c; }
+      } else if (c === '"') { inQuotes = true; }
+      else if (c === ",") { row.push(field); field = ""; }
+      else if (c === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+      else if (c !== "\r") { field += c; }
+    }
+    if (field !== "" || row.length) { row.push(field); rows.push(row); }
+    return rows;
+  }
+
+  function getRows(id, tab, range) {
+    return fetch(sheetUrl(id, tab, range), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+      .then(parseCSV);
+  }
+
+  function joinNames(list) {
+    if (list.length <= 1) return list.join("");
+    return list.slice(0, -1).join(", ") + ", and " + list[list.length - 1];
+  }
+
+  // Team names
+  getRows(TEAM_SHEET, "Team", "A5:B60").then(function (rows) {
+    var byTeam = {};
+    rows.forEach(function (r) {
+      var name = (r[0] || "").trim(), team = (r[1] || "").trim();
+      if (!name || !team) return;
+      (byTeam[team] = byTeam[team] || []).push(name);
+    });
+    document.querySelectorAll(".names[data-team]").forEach(function (el) {
+      var names = (byTeam[el.dataset.team] || []).slice();
+      if (el.dataset.lead) names.unshift(el.dataset.lead);
+      el.classList.remove("loading");
+      el.textContent = names.length ? joinNames(names) : "Names coming soon.";
+    });
+  }).catch(function () {
+    document.querySelectorAll(".names[data-team]").forEach(function (el) {
+      el.textContent = "Couldn't load names. Check the group text.";
+    });
+  });
+
+  // Cookies
+  var tally = document.getElementById("tally");
+  var bar = document.getElementById("bar");
+  var list = document.getElementById("cookie-list");
+
+  Promise.all([getRows(COOKIE_SHEET, "Cookies", "B3"), getRows(COOKIE_SHEET, "Cookies", "A7:C60")])
+    .then(function (res) {
+      var goal = parseFloat((res[0][0] || [])[0]) || 0;
+      var total = 0;
+      list.textContent = "";
+      res[1].forEach(function (r) {
+        var who = (r[0] || "").trim(), what = (r[1] || "").trim();
+        var qty = parseFloat(r[2]);
+        if (!who && !what) return;
+        if (!isNaN(qty)) total += qty;
+        var li = document.createElement("li");
+        var left = document.createElement("div");
+        var cookie = document.createElement("div");
+        cookie.textContent = what || "Cookie to be decided";
+        var person = document.createElement("div");
+        person.className = "who";
+        person.textContent = who;
+        left.appendChild(cookie);
+        left.appendChild(person);
+        var right = document.createElement("div");
+        right.className = "qty";
+        right.textContent = isNaN(qty) ? "" : qty + " doz";
+        li.appendChild(left);
+        li.appendChild(right);
+        list.appendChild(li);
+      });
+      var done = goal > 0 && total >= goal;
+      tally.textContent = goal
+        ? total + " of " + goal + " dozen" + (done ? ". We have enough!" : "")
+        : total + " dozen signed up";
+      tally.classList.toggle("done", done);
+      bar.classList.toggle("done", done);
+      bar.firstElementChild.style.width = goal ? Math.min(100, total / goal * 100) + "%" : "0";
+      if (!list.children.length) {
+        var empty = document.createElement("li");
+        empty.className = "muted";
+        empty.textContent = "No one has signed up yet.";
+        list.appendChild(empty);
+      }
+    })
+    .catch(function () {
+      tally.textContent = "See the sign-up sheet";
+      tally.classList.add("muted");
+      bar.style.display = "none";
+    });
+})();
+</script>
+</body>
+</html>
