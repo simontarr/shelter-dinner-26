@@ -158,9 +158,12 @@ def main():
         edits = [op for op in sm.get_opcodes() if op[0] != "equal"]
         # Apply from the end of the string so earlier positions stay valid.
         for tag, i1, i2, j1, j2 in reversed(edits):
-            for ctx in (12, 20, 30, 45):
-                a, b = max(0, i1 - ctx), min(len(old), i2 + ctx)
+            for lc, rc in ((12, 12), (20, 20), (30, 30), (12, 0), (0, 12),
+                           (20, 0), (0, 20), (6, 0), (0, 6), (3, 0), (0, 3), (0, 0)):
+                a, b = max(0, i1 - lc), min(len(old), i2 + rc)
                 old_seg = old[a:b]
+                if not old_seg:
+                    continue
                 new_seg = old[a:i1] + new[j1:j2] + old[i2:b]
                 if html.count(old_seg) == 1:
                     html = html.replace(old_seg, new_seg)
