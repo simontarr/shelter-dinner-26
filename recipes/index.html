@@ -21,7 +21,9 @@
   .date { color: var(--red); font-weight: 700; margin: 6px 0 24px; }
   h2 { font-size: 1.6rem; margin: 0 0 4px; }
   .intro { margin: 0 0 24px; }
-  .yield { margin: 0 0 16px; }
+  .yield { margin: 0 0 12px; }
+  .download { margin: 0 0 20px; }
+  .download a { display: inline-block; padding: 9px 16px; border: 2px solid var(--accent); border-radius: 10px; color: var(--accent); font-weight: 700; text-decoration: none; }
   h3 { font-size: 1.25rem; margin: 32px 0 12px; break-after: avoid; }
   .card { border-radius: 14px; padding: 22px 20px; margin: 0 0 20px; background: var(--fill); }
   .pie { --fill: var(--pie); --accent: var(--red); }
@@ -32,7 +34,7 @@
   .steps { margin: 0; padding-left: 1.5em; }
   .steps li { margin: 0 0 10px; padding-left: 4px; }
   .steps li::marker { color: var(--accent); font-weight: 700; }
-  @media print { body { font-size: 12pt; } main { max-width: none; padding: 0; } .greens { break-before: page; } }
+  @media print { .download { display: none; } body { font-size: 12pt; } main { max-width: none; padding: 0; } .greens { break-before: page; } }
 </style>
 </head>
 <body>
@@ -45,6 +47,7 @@
   <section class="card pie" id="pie">
     <h2>Galilee Pot Pie</h2>
     <p class="yield">Makes about 8 servings.</p>
+    <p class="download"><a href="galilee-pot-pie.paprikarecipes" download="Galilee Pot Pie.paprikarecipes">Download for Paprika</a></p>
     <h3>For the biscuits</h3>
     <ul class="ingredients">
       <li>2¼ C flour</li>
@@ -116,6 +119,7 @@
   <section class="card greens" id="greens">
     <h2>Galilee Greens</h2>
     <p class="yield">Makes about 10-15 servings.</p>
+    <p class="download"><a href="galilee-greens.paprikarecipes" download="Galilee Greens.paprikarecipes">Download for Paprika</a></p>
     <ul class="ingredients">
       <li>2 (16 oz) bags of chopped, washed collard greens</li>
       <li>2 smoked ham hocks (Central Meat is best)</li>

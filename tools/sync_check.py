@@ -32,6 +32,7 @@ PAGE_IGNORE = {
     "See everyone's team and status",
     "Christmas cookies",
     "Add your cookies",
+    "Download for Paprika",
 }
 
 BLOCK_TAGS = {"h1", "h2", "h3", "p", "li", "dt", "dd", "div", "main", "ul", "dl", "section"}
